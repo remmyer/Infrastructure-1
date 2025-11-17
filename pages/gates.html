@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infrastructure Notes | Logic Gates</title>
+<link rel="stylesheet" type="text/css" href="../styles/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/icon/favicon-16x16.png">
+</head>
+<body>
+
+<header><h1>INFRASTRUCTURE I</h1>
+<h3>LOGIC GATES</h3>
+</header>
+
+<nav>
+	<a href="../infra_notes.html">Home</a>
+	<a href="command.html">Terminal Commands</a>
+	<a href="search.html">Search Engines vs LLM</a>
+	<a href="gates.html">Logic Gates</a>
+	<a href="hardware.html">Hardware</a>
+	<a href="software.html">Software</a>
+	<a href="resources.html">Resources</a>
+</nav>
+
+<main>
+
+<!--Logic Gates:
+- ALL THE TRUTH TABLES!!
+- AND, OR, NOT, XOR, NAND, NOR
+
+And
+In 1 In 2 Ouput
+1 1 1
+1 0 0
+
+- How they can be combined to create circuits like half adders-->
+
+
+<h1>Boolean and Logic Gates</h1>
+<p>Consists of true, or false, and 0, and 1 statements</p>
+<p>0 = false, 1 = true</p>
+<figure><img alt="Different types of logic gates" src="../assets/logicgates.jpg"><figcaption>Logic Gates found on <a href="https://www.elprocus.com/wp-content/uploads/Basic-Logic-Gates-300x188.jpg" target="_blank">ElProCus</a></figcaption></figure>
+
+<section class="textBlock">
+	<h2>AND Gate</h2>
+	<p><strong>Both inputs</strong> must be <strong>true</strong>, to output <strong>true</strong></p>
+</section>
+<section class="textBlock">
+	<h2>OR Gate</h2>
+	<p><strong>At least</strong> one input must be <strong>true</strong>, to output <strong>true</strong></p>
+</section>
+<section class="textBlock">
+	<h2>NOT Gate</h2>
+	<p>Output will be the <strong>reverse</strong> of the input</p>
+</section>
+<section class="textBlock">
+	<h2>NAND Gate</h2>
+	<p>If <strong>both</strong> inputs are <strong>true</strong>, it will output <strong>false</strong></p>
+</section>
+<section class="textBlock">
+	<h2>NOR Gate</h2>
+	<p>If <strong>any</strong> of the inputs are <strong>true</strong>, it outputs <strong>false</strong></strong></p>
+</section>
+<section class="textBlock">
+	<h2>XOR Gate</h2>
+	<p><strong>Odd number</strong> of its inputs should be <strong>true</strong> to output <strong>true</strong></p>
+</section>
+<h2>Truth Tables</h2>
+<figure><img alt="Logic Gates with Truth Tables" src="../assets/truthtable.png"><figcaption>Logic Gate Truth Tables found on <a href="https://www.theengineeringprojects.com/2020/12/basic-logic-gates-in-proteus-with-truth-table.html" target="_blank">The Engineering Projects</a></figcaption></figure>
+<h2>Half-Adder</h2>
+<p>This figure shows us how to combine different logic gates to create a half-adder, which generates 2 outputs of a sum and carry</p>
+<figure><img alt="Graphical representation of a Half-Adder using differnt logic gates" src="../assets/halfadder.png"><figcaption>Half-Adder found on <a href="https://www.geeksforgeeks.org/digital-logic/implementation-of-full-adder-using-half-adders/" target="_blank">GeeksForGeeks</a></figcaption></figure>
+
+
+
+
+</main>
+</body>
+</html>

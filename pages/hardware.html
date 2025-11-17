@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infrastructure Notes | Hardware</title>
+<link rel="stylesheet" type="text/css" href="../styles/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/icon/favicon-16x16.png">
+</head>
+<body>
+
+<header><h1>INFRASTRUCTURE I</h1>
+<h3>HARDWARE</h3>
+</header>
+<nav>
+	<a href="../infra_notes.html">Home</a>
+	<a href="command.html">Terminal Commands</a>
+	<a href="search.html">Search Engines vs LLM</a>
+	<a href="gates.html">Logic Gates</a>
+	<a href="hardware.html">Hardware</a>
+	<a href="software.html">Software</a>
+	<a href="resources.html">Resources</a>
+</nav>
+
+<main>
+<h1>What is a computer?</h1>
+<p>A computer is a device that manipulates information automatically based off a set of rules called an algorithm.</p>
+
+<section class="jumpSection">
+<h1>Jump to a section</h1>
+<a href="#components">Quick component overview</a>
+<a href="#cpu">CPU</a>
+<a href="#gpu">GPU</a>
+<a href="#memory">Memory</a>
+<a href="#storage">Storage</a>
+<a href="#motherboard">Motherboard</a>
+</section>
+
+<h1>What is hardware?</h1>
+<p>Physical components of a computer<p>
+
+<figure><img alt="Hardware component: Central Processing Unit" src="../assets/hardwarepic.png"><figcaption>Hardware by <a target="_blank" href="https://builtin.com/hardware">builtin</a></figcaption></figure>
+
+<section class="textBlock" id="components">
+<h1>Components</h1>
+<ul>
+	<li>Motherboard</li>
+	<li>CPU</li>
+	<li>RAM</li>
+	<li>GPU</li>
+	<li>Expansion Cards</li>
+	<li>Power Supply</li>
+	<li>CD/DVD Drive</li>
+	<li>HDD/SSD</li>
+	<li>System Unit (Case)</li>
+</ul>
+</section>
+
+<section class="textBlock">
+<h1>Peripherals</h1>
+<ul>
+	<li>Mouse</li>
+	<li>Keyboard</li>
+	<li>Monitor</li>
+	<li>Speakers</li>
+</ul>
+</section>
+
+<figure><img alt="Components of a computer" src="../assets/computercomponents.jpg"><figcaption>Components of a computer by <a target="_blank" href="https://cdn.educba.com/academy/wp-content/uploads/2023/08/Components-of-Computers-Image.jpg">EDUCBA</a></figcaption></figure>
+
+
+<section class="textBlock">
+<h2>Motherboard</h2>
+<p>Every component is attached to the motherboard through "buses", bus being a special kind of wire that connects pieces of hardware together. Most ports are connected to the motherboard.</p>
+</section>
+
+
+<section class="textBlock">
+<h2>Central Processing Unit (CPU)</h2>
+<p>The central processing unit is the main processor inside a computer that manipulates information, and instructions given from RAM</p>
+<p>You can find more about the CPU <a href="#cpu">here</a></p>
+</section>
+
+
+<section class="textBlock">
+<h2>Random-Access Memory (RAM)</h2>
+<p>The RAM is a type of memory that is inside of a computer used to temporarily store information, or data</p>
+</section>
+
+<section class="textBlock">
+<h1>Local Storage</h1>
+<p>Data that is stored locally on your device</p>
+</section>
+
+<section class="textBlock">
+<h2>Hard Disk Drive (HDD)</h2>
+<p>An HDD is a device part of a computer, either internal or external, that stores data, even when the device is turned off</p>
+</section>
+
+
+<section class="textBlock">
+<h2>Solid-State Drive (SSD)</h2>
+<p>A solid-state drive is another device that's purpose, like the hard disk drive, is to store data, it is typically faster than a HDD</p>
+</section>
+
+<section class="textBlock">
+<h1>Cloud Storage</h1>
+<p>Data that is stored over the cloud</p>
+</section>
+
+<section class="textBlock">
+<h2>Examples:</h2>
+<a href="https://www.microsoft.com/en-ca/microsoft-365/onedrive/online-cloud-storage">OneDrive</a>
+<a href="https://www.dropbox.com/features/cloud-storage">Dropbox</a>
+<a href="https://workspace.google.com/products/drive/">Google Drive</a>
+<a href="https://www.icloud.com/">ICloud</a>
+</section>
+
+<!--Hardware:
+- Transistor:
+- what are the parts of a transistor?collector base emittor
+input output and base
+- Why they're important
+- ICs: integrated circuits
+- What are they? how do they related to transistors?
+- Why are the better than trasnsistors?
+- Why are they important?
+- Computer Starter Pack:
+- What even is a computer?
+- CPU, RAM, Storage, peripherals
+- basic components of a computer?
+- what are their roles?
+-Breadboard:
+- how breadboards work?
+- circuits, how to make circuit
+- LEDs, Resistors, why they are necessary
+ -->
+
+<section class="textBlock">
+<h1>Transistors</h1>
+<p>Tiny pieces of hardware that can <strong>control</strong> the flow of electricity made by semi-conductive metals</p>
+<p>Composted of an <strong>emittor</strong>, <strong>base</strong>, and <strong>collector</strong></p>
+
+<dl>
+	<dt>Emitter</dt>
+		<dd><strong>Emits</strong> the charge that is controlled by the base</dd>
+	<dt>Base</dt>
+		<dd><strong>Determines</strong> if the charge will go on or not</dd>
+	<dt>Collector</dt>
+		<dd><strong>Collects</strong> the charge and <strong>sends</strong> them to the next part of the circuit</dd>
+</dl>
+<figure><img alt="Image of a transistor" src="../assets/transistor.jpg"><figcaption>Transistor found on <a href="https://builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/1_transistor.png" target="_blank">Builtin</a></figcaption></figure>
+
+
+<h1>Integrated Chip (IC)</h1>
+<p>Tiny piece of hardware that combines many electronic components like <strong>transistors</strong>.</p>
+<p>These pieces of hardware are important in circuits, and are better than transistors because they compress the functionality of <strong>many</strong> transistors into one
+smaller piece of hardware, which makes them more <strong>convenient</strong>, and <strong>reliable</strong>.</p>
+<figure><img alt="Image of an integrated chip" src="../assets/ic.jpg"><figcaption>Integrated chip found on <a href="https://www.bomzon.com/wp-content/uploads/2022/11/What-is-an-IC-Chip.jpg" target="_blank">BOMZON</a></figcaption></figure>
+
+
+<h1>Breadboard</h1>
+<p>Breadboards are relatively small construction bases used to create prototypes of electronic circuits</p>
+
+<figure><img alt="Image of a breadboard" src="../assets/breadboard.jpg"><figcaption>Breadboard found on <a href="https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard/all" target="_blank">sparkfun</a></figcaption></figure>
+
+<p>To make a circuit, we have to connect the board to a battery, and current will flow through different rows, and columns depending on the charge, and placement of wires, transistors, ICs, etc.</p>
+<figure><img alt="Diagram of how breadoards work" src="../assets/breadboardlinks.gif"><figcaption>Diagram of a breadboard found on <a href="https://electronicsclub.info/breadboard.html" target="_blank">Electronics Club</a></figcaption></figure>
+
+
+<h1>Different components</h1>
+
+<h2>LEDs</h2>
+<p>LED stands for light-emitting diode.They are semiconductive devices that emit light when an electric current passes through them.</p>
+<p>They are useful in circuits to let us know if the charge is positive, or not, and to help us know if the circuit is working right.</p>
+<figure><img alt="Light Emitting Diode graphics art" src="../assets/led.png"><figcaption>LEDs found on <a href="https://byjus.com/physics/light-emitting-diode/#:~:text=Asked%20Questions%20%E2%80%93%20FAQs-,What%20is%20LED?,with%20the%20majority%20charges%20carriers." target="_blank">Byjus</a></figcaption></figure>
+
+<h2>Resistors</h2>
+<p>Resistors are very crucial electronic components that help <strong>regulate</strong>, and <strong>resist</strong> the flow of the current to make sure it doesn't overflow</p>
+<p>It is necessary to <strong>protect</strong> the circuit and it's components from getting into any damage</p>
+<figure><img alt="" src="../assets/resistor.png"><figcaption>Resistor found on <a href="https://www.allelcoelec.com/blog/Comprehensive-Guide-to-Resistors-Types,Functions,Symbols-and-Applications.html?srsltid=AfmBOood3vVY6U0sB4ZsL9hki2F0ziTVxzSMDt7J5Lwj42XhQ1AO7sWr" target="_blank">ALLELCO</a></figcaption></figure>
+
+<h2>Jumper Wire</h2>
+<p>These wires are used to connect the charge between the different components to make sure the entire circuit is connected</p>
+<figure><img alt="A couple of jumper wires" src="../assets/jumperwire.jpg"><figcaption>Jumper Wires found on <a href="https://en.wikipedia.org/wiki/Jump_wire#/media/File:A_few_Jumper_Wires.jpg" target="_blank">WikiMedia</a></figcaption></figure>
+</section>
+
+
+<section class="textBlock" id="cpu">
+<h1>Central Processing Unit (CPU)</h1>
+<p>The CPU is consisted of a few different parts that all serve different purposes.</p>
+<h2>Control Unit (CU)</h2>
+<p>The control unit inside the CPU is the <strong>manager</strong> or <strong>brain</strong> of the CPU. It <strong>fetches</strong>, <strong>decodes</strong>, and <strong>executes</strong> operations by sending them to the necessary areas, like to the ALU, to the memory, and or to any input or output devices by using <strong>control signals</strong> that tell these parts what to do.</p>
+<h2>Arithmetic Logic Unit (ALU)</h2>
+<p>The ALU is a part inside the CPU that performs <strong>basic arithmetic operations</strong> on integer <strong>binary</strong> numbers.</p>
+<h2>Registers</h2>
+<p>Registers are very fast but small <strong>storage areas</strong> that are inside the CPU to hold certain <strong>data</strong>, or <strong>instructions</strong>.</p>
+<figure><img alt="CPU model" src="../assets/cpu.webp"><figcaption>CPU Model found on <a href="https://medium.com/@esmerycornielle/the-cpu-and-the-memory-2eb300d6c72d" target="_blank">Medium</a></figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>Cache</h2>
+<p>CPU Cache is <strong>small</strong>, but <strong>very fast memory location</strong> in or near the CPU that stores data that is frequently used to speed up the process rather than always having to access to the RAM.</p>
+<figure><img alt="CPU memory hierarchy" src="../assets/memoryhierarchy.webp"><figcaption>Memory hierarchy found on <a href="https://medium.com/@esmerycornielle/the-cpu-and-the-memory-2eb300d6c72d" target="_blank">Medium</a></figcaption></figure>
+<h2>Cores</h2>
+<p>A core is a single processing unit within the CPU</p>
+<figure><img alt="CPU cores" src="../assets/cores.png"><figcaption>Dual Core vs Quad Core CPU found on <a href="https://phoenixnap.com/kb/dual-core-vs-quad-core" target="_blank">Pheonix Nap</a></figcaption></figure>
+<h2>Clockspeed</h2>
+<p>Clockspeed is the <strong>speed</strong> of the CPU in hertz. 1 billion hertz is 1 gigahertz</p>
+<figure><img alt="CPU clockspeed" src="../assets/clockspeed.png"><figcaption>CPU Speed by me</figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>Machine Cycle</h2>
+<p>A machine cycle consists of the <strong>steps performed</strong> by the CPU for each <strong>instruction</strong> recieved.</p>
+<figure><img alt="CPU Machine Cycle" src="../assets/machine-cycle.png"><figcaption>Machine Cycle found on <a href="https://www.computerhope.com/jargon/m/machcycl.htm" target="_blank">Computer Hope</a></figcaption></figure>
+</section>
+
+<section class="textBlock" id="gpu">
+<h1>Graphics Processing Unit (GPU)</h1>
+<p>The GPU is an electronic part of the computer that is designed to <strong>process digital images, and videos</strong>, and to accelerate <strong>computer graphics</strong>. It can be either discrete or integrated.</p>
+<p>Optimizes <strong>parallel</strong> processing.</p>
+<figure><img alt="GPU architecture" src="../assets/gpu.webp"><figcaption>CPU vs GPU architecture found on <a href="https://medium.com/ai-insights-cobet/understanding-gpu-architecture-basics-and-key-concepts-40412432812b" target="_blank">Medium</a></figcaption></figure>
+</section>
+
+<section class="textBlock" id="memory">
+<h1>Memory</h1>
+<p>This is one way for the computer to remember information, except this one is temporary</p>
+<figure><img alt="Memory" src="../assets/memory.png"><figcaption>Memory sticks found on <a href="https://www.crucial.com/articles/about-memory/support-what-does-computer-memory-do?srsltid=AfmBOooG0Szsyp3bxEy-weLxziZhgGhBkmlcoSLCvWsJdxURTJYRGO6Q" target="_blank">crucial</a></figcaption></figure>
+<h2>Random Access-Memory (RAM)</h2>
+<p>RAM stands for random-access memory. It is a temporary form of storage that works directly with the CPU to transfer information, and hold information.</p>
+<p>There are different types of RAM</p>
+</section>
+
+<section class="textBlock">
+<h2>SRAM</h2>
+<p>SRAM is Static RAM. It is a type of volatile memory, which means it's a type of memory that only functions while the power is on.</p>
+<p>This type of memory stores data using a stable circuit of transistors, which means it doesn't have to be constantly refreshed like DRAM.</p>
+<figure><img alt="SRAM" src="../assets/sram.webp"><figcaption>Static RAM found on <a href="https://www.britannica.com/technology/static-random-access-memory" target="_blank">Britannica</a></figcaption></figure>
+<p>This type of RAM is fast access, which makes it perfect for memory inside CPU, like the registers, and cache. It's also larger, and more expensive than DRAM.</p>
+</section>
+
+<section class="textBlock">
+<h2>DRAM</h2>
+<p>DRAM is Dynamic RAM. It is a type of volatile memory that is used as the computer's main system memory. It stores bits of its data into capacitors</p>
+<p>which makes it lose data, as it leaks charge. It has to be refreshed thousands of times per second. It is slower, and cheaper than SRAM.</p>
+<figure><img alt="DRAM" src="../assets/dram.jpg"><figcaption>Dynamic RAM found on <a href="https://www.tutorialspoint.com/computer_fundamentals/dynamic_random_access_memory_dram.htm" target="_blank">tutorialspoint</a></figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>SDRAM</h2>
+<p>SDRAM (Synchronized Dynamic RAM) is a type of DRAM, that is synchronized with the CPU Clock.</p>
+<p>"Double Data Rate," is an evolution of SDRAM that transfers data on both the rising and falling edges of the clock signal. </p>
+<p>DDR2, DDR3, DDR4, DDR5 (latest off of 2025)</p>
+<figure><img alt="SDRAM" src="../assets/sdram.jpg"><figcaption>Static Dynamic RAM found on <a href="https://en.wikipedia.org/wiki/Synchronous_dynamic_random-access_memory" target="_blank">Wikipedia</a></figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>ROM</h2>
+<p>ROM is Read Only Memory. ROM is a type of memory used to permanently store data or instructions that do not change, such as the firmware </p>
+<figure><img alt="ROM" src="../assets/rom.jpg"><figcaption>ROM found on <a href="https://en.wikipedia.org/wiki/Read-only_memory" target="_blank">Wikipedia</a></figcaption></figure>
+</section>
+
+<section class="textBlock" id="storage">
+
+<section class="textBlock">
+<h2>Magnetic Storage</h2>
+<p>Magnetic storage uses polarity (positive or negative) to encode binary values that are also two state. Examples of magnetic storage include HDDs</p>
+<p>The downsides are that since HDDs have moving parts, they wear down over time, and eventually break</p>
+<figure><img alt="hdd" src="../assets/HDD.jpg"><figcaption>HDD found on <a href="https://en.wikipedia.org/wiki/Hard_disk_drive" target="_blank">Wikipedia</a></figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>Optical Storage</h2>
+<p>Optical storage uses lasers to measure the reflective qualities of a disc. The laser reads 1s and 0s from the disc.</p>
+<p>Examples are CDs, DVDs, and Blu-ray discs, you cannot scratch a disc because it will get in the way of the reading</p>
+<figure><img alt="Optical storage" src="../assets/optic.jpg"><figcaption>Optical Storage found on <a href="https://en.wikipedia.org/wiki/Optical_storage" target="_blank">Wikipedia</a></figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>Flash Memory</h2>
+<p>Flash memory is a type of nonvolatile, solid-state memory that holds data even when the computer power is off using special transistors.</p>
+<p>Rewritable: You can erase and write data many times. No moving parts: Fully solid-state (unlike hard drives). Durable & compact: Used in small, portable devices.</p>
+<p>Faster than traditional HDDs, but usually slower than RAM. Does not have to be refreshed like DRAM, and it does not need constant power like SRAM</p>
+<figure><img alt="Flash Drive" src="../assets/flash.jpg"><figcaption>Flash drive found on <a href="https://en.wikipedia.org/wiki/Flash_memory" target="_blank">Wikipedia</a></figcaption></figure>
+</section>
+
+<section class="textBlock" id="motherboard">
+<h1>Motherboard</h1>
+<p>The motherboard is the main circuit board in a computer that connects and allows communication between all crucial electronic components.</p>
+<p>It also provides power and ports for external connections, while recieving power from the power supply unit.</p>
+<figure><img alt="Motherboard" src="../assets/mb.jpg"><figcaption>Motherboard found on <a href="https://www.computerhope.com/jargon/m/mothboar.htm" target="_blank">Computer Hope</a></figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>Types of ports</h2>
+<ul>
+	<li>Mouse, and Keyboard</li>
+	<li>Modern Video Ports</li>
+	<li>Visual and Video Ports</li>
+	<li>Sound Card Ports</li>
+	<li>USB Connectors</li>
+	<li>SATA (for HDD, SSD, or optical drives)</li>
+	<li>eSATA (for external drives)</li>
+</ul>
+<figure><img alt="Motherboard ports" src="../assets/ports.jpg"><figcaption>Motherboard ports found on <a href="https://www.tutorialsweb.com/computers/pc-motherboard-3.htm" target="_blank">TutorialsWeb</a></figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>BIOS/UEFI</h2>
+<p>Binary Input/Output System is firmware embedded into the computer's motherboard using flash memory.</p>
+<p>Unified Extensible Firmware Interface is a modern version of the BIOS that has a better interface, and more features</p>
+<figure><img alt="BIOS vs UEFI" src="../assets/biosuefi.webp"><figcaption>BIOS vs UEFI found on <a href="https://www.pcmag.com/how-to/how-to-update-your-computers-bios" target="_blank">PC Mag</a></figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>The Boot Process</h2>
+<p>1. When power turns on, CPU loads instructions from BIOS or UEFI</p>
+<p>2. POST (Power on self test) is run, which verifies if CPU, RAM, Motherboard, and other connected hardware devices are working.</p>
+<p>3. The bootloader program is used to find and load the OS kernel</p>
+<p>4. Once the OS kernel is loaded, the OS takes control, and with the help of the BIOS or UEFI, it identifies the physical memory layout, and assigns memory adresses</p>
+<figure><img alt="The boot process" src="../assets/bootprocess.webp"><figcaption>The Boot Process found on <a href="https://computersforschool.wordpress.com/the-boot-process-2/" target="_blank">Computers for School</a></figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>Setup Program</h2>
+<p>The setup program is the program you open before your system boots to open the BIOS/UEFI interface to change settings</p>
+<figure><img alt="Setup Utility" src="../assets/setupprogram.jpg"><figcaption>BIOS Setup Utility found on <a href="https://docs.oracle.com/cd/E19269-01/820-5830-13/app_bios.html" target="_blank">Oracle Docs</a></figcaption></figure>
+</section>
+
+<section class="textBlock">
+<h2>CMOS</h2>
+<p>CMOS stands for Complementary Metal-Oxide-Semiconductor, and is a memory chip that stores the BIOS configuration while being powered by a battery.</p>
+<p>CMOS isn't used anymore in most computers.</p>
+<figure><img alt="CMOS battery" src="../assets/cmos.png"><figcaption>CMOS found on <a href="https://www.corsair.com/us/en/explorer/diy-builder/memory/what-are-cmos-bios-and-uefi/?srsltid=AfmBOopkVBDVrR7oWtDx_f-1a67nKRsdHi7sGFyUv19-1dbgiY4GxILD" target="_blank">Corsair</a></figcaption></figure>
+</section>
+</main>
+</body>
+</html>

@@ -1,0 +1,164 @@
+body{
+	font-family:Nunito, Helvetica, Arial;
+	background: radial-gradient(#202124, #0F0F12);
+	color:white;
+	text-align:center;
+	margin:0;
+}
+
+header h1{
+	font-family:League Spartan, Helvetica, Arial;
+	font-size:50px;
+	color:#ea80fc;
+	text-shadow:5px 5px 5px rgba(255, 0, 132, 0.2);
+	margin-bottom:0.2em;
+}
+
+header h3{
+	font-family:DM Sans, Helvetica, Arial;
+	font-size:32px;
+	margin-top:0;
+}
+
+iframe{
+	width:45em;
+	height:30em;
+}
+
+img{
+	width:40em;
+	border-radius:10px;
+	box-shadow:10px 10px 10px rgba(0, 0, 0, 0.2);
+}
+
+nav{
+	background-color:#0C0C0E;
+	border-radius:15px;
+	margin:1em;
+	padding:1em;
+	display:flex;
+	justify-content:center;
+	justify-content: space-around;
+}
+
+nav a{
+	text-decoration:none;
+	font-size:21px;
+	padding:20px;
+	border-radius:18px;
+	transition-name:ease-in;
+	transition-duration:0.2s;
+}
+
+nav a:hover{
+	background-color:#232329;
+	transition-duration:0.2s;
+	transition:ease-in;
+	font-weight:800;
+	transition-name:ease-in;
+	transition-duration:0.1s;
+}
+
+a{
+	color:#ea80fc;
+}
+
+p{
+	font-size:20px;
+}
+
+ul{
+	padding:0;
+}
+
+li{
+	list-style-type:none;
+	font-size:1.2em;
+}
+
+main{
+	display:flex;
+	margin:auto;
+	flex-direction:column;
+	flex-wrap:wrap;
+	justify-content:center;
+	width:50%;
+	
+}
+
+.homeShortcuts{
+	display:flex;
+	flex-wrap:wrap;
+	justify-content:center;
+}
+
+.homeShortcuts section{
+	margin:1em;
+}
+
+.homeShortcuts img{
+	transition-name:ease-in;
+	transition-duration:0.2s;
+}
+
+.homeShortcuts img:hover{
+	transform:translateY(-1em);
+	transition-name:ease-in;
+	transition-duration:0.2s;
+}
+.textBlock{
+	display:flex;
+	justify-content:center;
+	flex-direction:column;
+	background: linear-gradient(#242424, #404040);
+	border-radius:15px;
+	padding:0.5em;
+	margin:1em;
+}
+
+.jumpSection a{
+	display:flex;
+	font-size:22px;
+	flex-direction:column;
+}
+
+strong{
+	color:#ea80fc;
+}
+
+@media (max-width:910px){
+	img{
+		width:28em;
+	}
+	nav{
+		flex-direction:column;
+	}
+	nav a{
+		font-size:20px;
+	}
+	main{
+		width:100%;
+	}
+	iframe{
+		width:18em;
+		height:8em;
+	}
+}
+
+@media (max-width:850px){
+	header h1{
+		font-size:40px;
+	}
+	header h3{
+		font-size:20px;
+	}
+	h1{
+		font-size:30px;
+	}
+	p{
+		font-size:18px;
+	}
+	img{
+		width:20em;
+	}
+}
