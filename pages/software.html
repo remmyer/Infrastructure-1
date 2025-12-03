@@ -32,7 +32,7 @@
 <a href="#OS">Operating Systems</a>
 <a href="#cmd">Command Line</a>
 <a href="#filesystem">File Systems</a>
-<a href="#networking">Networking</a>
+<a href="#networking">Networking & Security</a>
 </section>
 
 
@@ -94,7 +94,7 @@ Binary -> decimal? Will discuss this more   -->
 
 <section class="textBlock" id="OS">
 	<h2>Operating Systems</h2>
-	<figure><img alt="" src="../assets/"><figcaption> by <a target="_blank" href=""></a></figcaption></figure>
+	<figure><img alt="Different operating system icons" src="../assets/os.jpg"><figcaption>Operating Systems by <a target="_blank" href="https://www.almabetter.com/bytes/articles/list-of-operating-system">AlmaBetter</a></figcaption></figure>
 	<p>An operating system is a system software that manages the computer's hardware, software resources, and provides services</p>
 	<p>It acts like the manager of the computer, which coordinates tasks between hardware, and applications</p>
 	<h3>Responsibilities of the OS</h3>
@@ -125,7 +125,7 @@ Binary -> decimal? Will discuss this more   -->
 
 <section class="textBlock" id="cmd">
 	<h2>Command Line & Git</h2>
-	<figure><img alt="" src="../assets/"><figcaption> by <a target="_blank" href=""></a></figcaption></figure>
+	<figure><img alt="command line interface" src="../assets/cli.jpg"><figcaption>Command Line Interface by <a target="_blank" href="https://itrelease.com/2021/04/advantages-and-disadvantages-of-command-line-interface-cli/">IT Realease</a></figcaption></figure>
 	<p>The command line is accessible through the CLI, and let's us navigate through file systems</p>
 	
 	<h4>Command Line prompts</h4>
@@ -180,10 +180,91 @@ Binary -> decimal? Will discuss this more   -->
 	
 </section>
 
+<section class="textBlock">
+	<h2>How data is encoded: Audio</h2>
+	<p>Everything is binary. For text the computer uses ASCII to convert into characters</p>
+	<p>For audio, sound is analog, it has continuous values, we need to convert into digital format (1s and 0s). This can be done via sampling.</p>
+	<p>Audio is encoded in 1s and 0s just like text. Represented usually as .mp3, .wav, etc...</p>
+</section>
+
+<section class="textBlock">
+	<h2>How data is encoded: Images</h2>
+	<p>Vector images store mathematical descriptions of shapes, not pixels. Stores commands like "Draw a circle at (200, 200) with radius 50 and color blue"</p>
+	<p>Raster images store pixels of color that are defined usually with RGB values -- Then stored as binary</p>
+</section>
+
+<section class="textBlock">
+	<h2>Metadata</h2>
+	<figure><img alt="Metadata for images" src="../assets/metadata.jpg"><figcaption>Metadata for pictures by <a target="_blank" href="https://www.digitalcitizen.life/what-file-s-metadata-and-how-edit-it/">Digital Citizen</a></figcaption></figure>
+	<p>Contains information about a file, like the size, date of creation, and type of file using a "magic number".</p>
+	<h3>Examples:</h3>
+	<ul>
+		<li>JPEG files: FF D8 FF</li>
+		<li>PDF files: 25 50 44 46</li>
+		<li>ZIP files: 50 4B 03 04</li>
+	</ul>
+</section>
+
+<section class="textBlock">
+	<h2>File Compression</h2>
+	<figure><img alt="Lossy vs Lossless" src="../assets/lssy.jpg"><figcaption>Lossy vs Lossless compression by <a target="_blank" href="https://www.ninjaone.com/blog/a-guide-to-lossy-vs-lossless-compression/">NinjaOne</a></figcaption></figure>
+	<p>File compression allows us to <strong>reduce the size</strong> of a file, whether it loses data or keeps it</p>
+	<h3>Types of compression</h3>
+	<ul>
+		<li><strong>Lossless compression:</strong> No data is lost from the original file, like ZIP, PNG, GIF, FLAC</li>
+		<li><strong>Lossy compression:</strong> Some data is permanently lost, usually data that humans can't notice, and reduces quality to save space, like MP3, JPEG, MPEG</li>
+	</ul>
+	<h3>Types of lossless compression</h3>
+	<ul>
+		<li><strong>Redundancy reduction:</strong> Repeating patterns are replaced with shorter representations, Example: AAAAABBB =&gt; 5A3B (Run-Length Encoding)</li>
+		<li><strong>Dictionary methods:</strong> Builds a dictionary of repeated strings</li>
+	</ul>
+</section>
+
 <section class="textBlock" id="networking">
-	<h2>Networking & Security</h2>
-	<figure><img alt="" src="../assets/"><figcaption> by <a target="_blank" href=""></a></figcaption></figure>
-	<p></p>
+	<h2>Networking</h2>
+	<figure><img alt="" src="../assets/network.png"><figcaption>Network by <a target="_blank" href="https://en.wikipedia.org/wiki/Local_area_network">Wikipedia</a></figcaption></figure>
+	<p>A network consists of multiples devices <strong>(hosts)</strong>, that <strong>connect</strong> to each other and <strong>communicate</strong> with one another to share <strong>resources</strong>.</p>
+	<h3>How do computers connect?</h3>
+	<ul>
+		<li><strong>Network Interface Card (NIC):</strong> Hardware that allows a device to connect to the network, which is like a digital postal system. Can be physical or virtual. Acts as a door to the network.</li>
+		<li><strong>IP (Internet Protocol) Addresses :</strong> Unique addresses assigned to a device, acts as the home address for the device.</li>
+		<li><strong>Routers:</strong> Acts like the post office between devices that allows data to be shared between them. While the data acts as the letters being sent.</li>
+		<li><strong>Modem:</strong>  The device that allows your computer or network to connect to the internet over a telephone line, cable, or fiber.</li>
+		<li><strong>Protocols:</strong> Acts like the rules of delivery.</li>
+		<li><strong>Data (Packets):</strong> When you send data over the network, the computer doesn't send it in one piece, it breaks it down into smaller units called packets, like each line of your letter being sent separately.</li>
+	</ul>
+</section>
+
+<section class="textBlock">
+	<h2>TCP/IP 4</h2>
+	<p>TCP/IP 4 is a layer model that organizes communication into four layers</p>
+	<figure><img alt="TCP/IP4 Model" src="../assets/tcp.jpg"><figcaption>TCP/IP 4 Model by <a target="_blank" href="http://www.steves-internet-guide.com/internet-protocol-suite-explained/">Steve's Internet Guide</a></figcaption></figure>
+	<ul>
+		<li><strong>Link Layer:</strong> The local handling of mail</li>
+		<li><strong>Internet Layer:</strong> The global postal routing system</li>
+		<li><strong>Transport Layer:</strong> Ensuring delivery quality</li>
+		<li><strong>Application Layer:</strong> The actual content you send</li>
+	</ul>
+</section>
+
+<section class="textBlock">
+	<h2>Security</h2>
+	<p>Cybersecurity is important, and it can be very easy to get scammed online if you're not careful enough.</p>
+	<figure><img alt="Cybersecurity" src="../assets/cybersecurity.jpeg"><figcaption>Cybersecurity by <a target="_blank" href="https://www.neit.edu/blog/5-reasons-to-consider-a-career-change-to-cyber-security">New England Institute of Technology</a></figcaption></figure>
+	<ul>
+		<li><strong>Phishing:</strong> Tricks you into giving your personal info by pretending to be a trusted source.</li>
+		<li>How to stay safe: Check sender addresses, look for spelling mistakes, don’t click on unexpected links, verify requests.</li>
+		<br>
+		<li><strong>Malware:</strong> Malicious software designed to harm your devices and steal your data.</li>
+		<li>How to stay safe:  Keep your devices updated, use reputable antivirus, download apps only from trusted sources. Avoid using public USB chargers, USB drivers from unknown sources</li>
+		<br>
+		<li><strong>Social Engineering:</strong> Real people manipulating you into revealing your information.</li>
+		<li>How to stay safe: Be cautious, verify identities, slow down when something feels rushed.</li>
+		<br>
+		<li><strong>Password attacks:</strong> A method attackers use to break into accounts. Trying to find passwords by brute force, by using leaked passwords from sites from data breaches, or guessing your passwords using your personal information</li>
+		<li>How to stay safe: Use long, unique passwords for each site.</li>
+	</ul>
 </section>
 
 </main>
