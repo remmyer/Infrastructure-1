@@ -19,7 +19,6 @@
 </header>
 <nav>
 	<a href="../infra_notes.html">Home</a>
-	<a href="command.html">Terminal Commands</a>
 	<a href="search.html">Search Engines vs LLM</a>
 	<a href="gates.html">Logic Gates</a>
 	<a href="hardware.html">Hardware</a>
@@ -27,13 +26,23 @@
 	<a href="resources.html">Resources</a>
 </nav>
 
+<section class="jumpSection">
+<h1>Jump to a section</h1>
+<a href="#numbers">Number Systems & Binary</a>
+<a href="#OS">Operating Systems</a>
+<a href="#cmd">Command Line</a>
+<a href="#filesystem">File Systems</a>
+<a href="#networking">Networking</a>
+</section>
+
+
 <main>
 <h1>What is software?</h1>
 <h2>Software</h2>
 <p>Programs, applications, the set of instructions that tell a computer what to do</p>
 
 <figure><img alt="Binary numbers on a screen" src="../assets/bitsbytes.jpg"><figcaption>Bits and Bytes by <a target="_blank" href="https://blog.suitestudios.io/article/bits-and-bytes-explained-why-these-nitty-gritty-details-matter-to-creative-studios">Suite</a></figcaption></figure>
-<h1>Explaining number systems</h1>
+<h1 id="numbers">Explaining number systems</h1>
 <p>Number systems depend on the type of base to determine their positional values,</p>
 <p>which are based on the base number, like Base-2 (Binary number system) to the power of <i>n</i>, <i>n</i> being
 the position (starting from 0, and going from right to left)</p>
@@ -134,9 +143,17 @@ Binary -> decimal? Will discuss this more   -->
 		<dt><strong>mv &lt;source&gt; &lt;destination&gt;</strong></dt>
 			<dd>Move or rename file/folder</dd>
 	</dl>
+	</section>
+	<section class="textBlock">
+	<h1>GitBash</h1>
+	<p>Command prompt that can be used to move around files/folders, rename, delete, and modify them.</p>
 
-	<h4>Git</h4>
-	<p></p>
+	<figure><img alt="Git bash graphic" src="../assets/gitbash.png"><figcaption>GitBash graphic art by <a target="_blank" href="https://www.gitkraken.com/blog/what-is-git-bash">GitKraken</a></figcaption></figure>
+	</section>
+		<section class="textBlock">
+	<h2>Git</h2>
+	<p>Git repositories are used to keep track of changes, and basically serves as a version history for your projects.</p>
+	<h2>Commands to create a remote repository with git</h2>
 	<dl>
 		<dt><strong>git init</strong></dt>
 			<dd>Initializes repository by creating a hidden file called .git in the folder</dd>
@@ -151,11 +168,19 @@ Binary -> decimal? Will discuss this more   -->
 
 <section class="textBlock" id="filesystem">
 	<h2>File System & File Types</h2>
-	<figure><img alt="" src="../assets/"><figcaption> by <a target="_blank" href=""></a></figcaption></figure>
+	<figure><img alt="File management diagram" src="../assets/files.jpg"><figcaption>Example of file organization by <a target="_blank" href="https://operatingsystemsam.wordpress.com/file-management/">OperatingSystemSam</a></figcaption></figure>
 	<p>A file system is the way a computer organizes, stores, and manages files, and folders</p>
+		
+	<h2>File Organization</h2>
+	<p>Be sure to name files correctly, avoid spaces, and capitalize as needed.</p>
+	<p>Make folders to <strong>separate</strong> and <strong>organize</strong> files depending on their categories and use.</p>
+	<h2>File Explorer vs GitBash Terminal</h2>
+	<figure><img alt="File Explorer User Interface" src="../assets/fileexplorer.png"><figcaption>Screenshot of file explorer by <a target="_blank" href="https://www.ghacks.net/2022/04/06/microsoft-announces-new-features-in-windows-11/">GHacks</a></figcaption></figure>
+	<figure><img alt="GitBash terminal" src="../assets/gitbashterminal.png"><figcaption>Screenshot of GitBash terminal by <a target="_blank" href="https://walterteng.com/how-to-add-git-bash-to-windows-terminal">WalterEng</a></figcaption></figure>
+	
 </section>
 
-<section class="textBlock" id="cmd">
+<section class="textBlock" id="networking">
 	<h2>Networking & Security</h2>
 	<figure><img alt="" src="../assets/"><figcaption> by <a target="_blank" href=""></a></figcaption></figure>
 	<p></p>
