@@ -46,8 +46,7 @@ nav a{
 	font-size:21px;
 	padding:20px;
 	border-radius:18px;
-	transition-name:ease-in;
-	transition-duration:0.2s;
+	transition: ease-in 0.2s;
 }
 
 nav a:hover{
@@ -55,8 +54,7 @@ nav a:hover{
 	transition-duration:0.2s;
 	transition:ease-in;
 	font-weight:800;
-	transition-name:ease-in;
-	transition-duration:0.1s;
+	transition: ease-in 0.2s;
 }
 
 a{
@@ -97,14 +95,12 @@ main{
 }
 
 .homeShortcuts img{
-	transition-name:ease-in;
-	transition-duration:0.2s;
+	transition: ease-in 0.2s;
 }
 
 .homeShortcuts img:hover{
 	transform:translateY(-1em);
-	transition-name:ease-in;
-	transition-duration:0.2s;
+	transition: ease-in 0.2s;
 }
 .textBlock{
 	display:flex;
