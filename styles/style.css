@@ -126,6 +126,33 @@ strong{
 	color:#ea80fc;
 }
 
+.carousel{
+	display:flex;
+	flex-direction: column;
+	align-content: center;
+	justify-content: center;
+	
+}
+
+.carousel img{
+	margin: auto;
+}
+
+button{
+	font-family:Nunito;
+	font-size:1.5rem;
+	width:20%;
+	margin:1em auto;
+	border-radius: 35px;
+	padding:0.2em;
+	background-color:#ea80fc;;
+	font-weight:700;
+}
+
+button:hover{
+	cursor:pointer;
+}
+
 @media (max-width:910px){
 	img{
 		width:28em;
