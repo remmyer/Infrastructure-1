@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infrastructure Notes | Network & Security</title>
+<link rel="stylesheet" type="text/css" href="../styles/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/icon/favicon-16x16.png">
+</head>
+<body>
+
+<header><h1>INFRASTRUCTURE I</h1>
+<h3>NETWORK & SECURITY</h3>
+</header>
+<nav>
+	<a href="../infra_notes.html">Home</a>
+	<a href="search.html">Search Engines vs LLM</a>
+	<a href="gates.html">Logic Gates</a>
+	<a href="hardware.html">Hardware</a>
+	<a href="software.html">Software</a>
+	<a href="network.html">Network & Security</a>
+	<a href="resources.html">Resources</a>
+</nav>
+
+<section class="jumpSection">
+<h1>Jump to a section</h1>
+<a href="#networking">Networking</a>
+<a href="#security">Security</a>
+</section>
+
+
+<main>
+<h1>Networking & Security</h1>
+
+<section class="textBlock" id="networking">
+	<h2>Networking</h2>
+	<figure><img alt="" src="../assets/network.png"><figcaption>Network by <a target="_blank" href="https://en.wikipedia.org/wiki/Local_area_network">Wikipedia</a></figcaption></figure>
+	<p>A network consists of multiples devices <strong>(hosts)</strong>, that <strong>connect</strong> to each other and <strong>communicate</strong> with one another to share <strong>resources</strong>.</p>
+	<h3>How do computers connect?</h3>
+	<ul class="longList">
+		<li><strong>Network Interface Card (NIC):</strong> Hardware that allows a device to connect to the network, which is like a digital postal system. Can be physical or virtual. Acts as a door to the network.</li>
+		<li><strong>IP (Internet Protocol) Addresses :</strong> Unique addresses assigned to a device, acts as the home address for the device.</li>
+		<li><strong>Routers:</strong> Acts like the post office between devices that allows data to be shared between them. While the data acts as the letters being sent.</li>
+		<li><strong>Modem:</strong>  The device that allows your computer or network to connect to the internet over a telephone line, cable, or fiber.</li>
+		<li><strong>Protocols:</strong> Acts like the rules of delivery.</li>
+		<li><strong>Data (Packets):</strong> When you send data over the network, the computer doesn't send it in one piece, it breaks it down into smaller units called packets, like each line of your letter being sent separately.</li>
+	</ul>
+</section>
+
+<section class="textBlock">
+	<h2>TCP/IP 4</h2>
+	<p>TCP/IP 4 is a layer model that organizes communication into four layers</p>
+	<figure><img alt="TCP/IP4 Model" src="../assets/tcp.jpg"><figcaption>TCP/IP 4 Model by <a target="_blank" href="http://www.steves-internet-guide.com/internet-protocol-suite-explained/">Steve's Internet Guide</a></figcaption></figure>
+	<ul>
+		<li><strong>Link Layer:</strong> The local handling of mail</li>
+		<li><strong>Internet Layer:</strong> The global postal routing system</li>
+		<li><strong>Transport Layer:</strong> Ensuring delivery quality</li>
+		<li><strong>Application Layer:</strong> The actual content you send</li>
+	</ul>
+</section>
+
+<section class="textBlock" id="security">
+	<h2>Security</h2>
+	<p>Cybersecurity is important, and it can be very easy to get scammed online if you're not careful enough.</p>
+	<figure><img alt="Cybersecurity" src="../assets/cybersecurity.jpeg"><figcaption>Cybersecurity by <a target="_blank" href="https://www.neit.edu/blog/5-reasons-to-consider-a-career-change-to-cyber-security">New England Institute of Technology</a></figcaption></figure>
+	<ul class="longList">
+		<li><strong>Phishing:</strong> Tricks you into giving your personal info by pretending to be a trusted source.</li>
+		<li>How to stay safe: Check sender addresses, look for spelling mistakes, don’t click on unexpected links, verify requests.</li>
+		<br>
+		<li><strong>Malware:</strong> Malicious software designed to harm your devices and steal your data.</li>
+		<li>How to stay safe:  Keep your devices updated, use reputable antivirus, download apps only from trusted sources. Avoid using public USB chargers, USB drivers from unknown sources</li>
+		<br>
+		<li><strong>Social Engineering:</strong> Real people manipulating you into revealing your information.</li>
+		<li>How to stay safe: Be cautious, verify identities, slow down when something feels rushed.</li>
+		<br>
+		<li><strong>Password attacks:</strong> A method attackers use to break into accounts. Trying to find passwords by brute force, by using leaked passwords from sites from data breaches, or guessing your passwords using your personal information</li>
+		<li>How to stay safe: Use long, unique passwords for each site.</li>
+	</ul>
+</section>
+
+</main>
+</body>
+</html>
